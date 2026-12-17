@@ -1,0 +1,15 @@
+{
+  "version": "0.6.1",
+  "notes": "Versión 0.6.1: el instalador se publica como descarga de GitHub (Releases)",
+  "pub_date": "2026-12-17T03:19:04.666Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySXpiYkEyL09rZXRIWjJWZi9KL2J1d2s1MUtuVXZXTzI5eDAybUhsYTZXZkc3dmZKSjU3QnJJOVIvNmsyMUorT0h3QUJPbUtienVQOTA2V1VoYzYxN2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc3NTE0CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC42LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xClN1VHZ6Q2lVenMrbXJxaW8vZ0pKVWJ3TTNoMzJJK1k1V3d4MlRrU1BlSFJaa0tWTmZYTUF6QmxiYXhRZmlHTDNQeW9CeENnYWNmMG8wbUhWOUpROEJBPT0K",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.6.1/PrintSmile-Studio-0.6.1-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySXpiYkEyL09rZXRIWjJWZi9KL2J1d2s1MUtuVXZXTzI5eDAybUhsYTZXZkc3dmZKSjU3QnJJOVIvNmsyMUorT0h3QUJPbUtienVQOTA2V1VoYzYxN2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDc3NTE0CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC42LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4xClN1VHZ6Q2lVenMrbXJxaW8vZ0pKVWJ3TTNoMzJJK1k1V3d4MlRrU1BlSFJaa0tWTmZYTUF6QmxiYXhRZmlHTDNQeW9CeENnYWNmMG8wbUhWOUpROEJBPT0K",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.6.1/PrintSmile-Studio-0.6.1-setup.exe"
+    }
+  }
+}
