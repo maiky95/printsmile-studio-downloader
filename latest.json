@@ -1,0 +1,15 @@
+{
+  "version": "0.7.1",
+  "notes": "Versión 0.7.1: PrintSmile CAD con ventana Orientar (gizmo, voltear, grilla milimetrada y regla) y la arcada superior con las coronas hacia abajo",
+  "pub_date": "2026-12-18T21:20:41.853Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySS9LVWxrZ09HeVJTUTc4Q1F2c0l4WUUzN094S1ZOTVVzdnc0OHlwVFlvM3F4aTRUeXg4UVVLRWw5WXkrWDNYNzNBazdwRThQUGk4R0NvSmcxcGcvTHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI4ODI0CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC43LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xClpTbGdKUVd5R1BKcDU0L2JtTmc1dUVzUXJwbll2b2tOc1loMFpJK2tSQzdYb2tGRHZQdkdZbDJpbGpneFRVc25JemNtVVlVdmZJQXptOHlMZE5ZdUNRPT0K",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.7.1/PrintSmile-Studio-0.7.1-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySS9LVWxrZ09HeVJTUTc4Q1F2c0l4WUUzN094S1ZOTVVzdnc0OHlwVFlvM3F4aTRUeXg4UVVLRWw5WXkrWDNYNzNBazdwRThQUGk4R0NvSmcxcGcvTHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI4ODI0CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC43LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xClpTbGdKUVd5R1BKcDU0L2JtTmc1dUVzUXJwbll2b2tOc1loMFpJK2tSQzdYb2tGRHZQdkdZbDJpbGpneFRVc25JemNtVVlVdmZJQXptOHlMZE5ZdUNRPT0K",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.7.1/PrintSmile-Studio-0.7.1-setup.exe"
+    }
+  }
+}
