@@ -1,0 +1,15 @@
+{
+  "version": "0.7.0",
+  "notes": "Instalador: prueba que el motor del CAD empaquetado arranca, y una versión publicada no sale sin el CAD",
+  "pub_date": "2026-12-18T19:37:16.904Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySS9yNzFaQUc1QWZTU1lqNFJ4dkx2akNXMkUwbTZjcE5qR0VodW54TFl5NXFBMnNlSUgvZ3ptWCsyRVdKR3h5Z1ZMWklrVzY1Rnk1bjVvZ3RuUWhtTHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjIyNjIzCWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCnlPMG0rODhndU91UWhUTlNtSWVFSldEeWdBQTJQYmhKMk5zOXN2aXNFVVJ2SEE5S3dDVmFNUzhwTDdHRTNqclUwQzV1TVpZSE13VFpJU3hHNXNSZ0R3PT0K",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.7.0/PrintSmile-Studio-0.7.0-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySS9yNzFaQUc1QWZTU1lqNFJ4dkx2akNXMkUwbTZjcE5qR0VodW54TFl5NXFBMnNlSUgvZ3ptWCsyRVdKR3h5Z1ZMWklrVzY1Rnk1bjVvZ3RuUWhtTHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjIyNjIzCWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCnlPMG0rODhndU91UWhUTlNtSWVFSldEeWdBQTJQYmhKMk5zOXN2aXNFVVJ2SEE5S3dDVmFNUzhwTDdHRTNqclUwQzV1TVpZSE13VFpJU3hHNXNSZ0R3PT0K",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.7.0/PrintSmile-Studio-0.7.0-setup.exe"
+    }
+  }
+}
