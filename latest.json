@@ -1,0 +1,15 @@
+{
+  "version": "0.7.2",
+  "notes": "Versión 0.7.2: PrintSmile CAD depurado con casos reales: segmentación sin manchas en el paladar ni en la encía lingual, pincel que no deja líneas ni borra al vecino, colores diente/encía, ejes solo del diente elegido y paso guiado a la arcada inferior",
+  "pub_date": "2026-12-19T00:02:25.798Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySTlZaUg3aDJaM29aWE5WbVpiaktlVVNaWlFRMU52d0dLNERxNDM2ZXJvbU9yVE9tVnJ2U0o0QUZzOGwzU3dOYTVqZS9XdzFXTnZ6Um5NR1lad3cxSUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM4NTM0CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC43LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yCkNlc0ZhZjZvWUY4bzhUalkzM29vRUtXMFJFbG5UZ0ZUZW8rZ0hZZ1dBN0JBMzlleEdRaGlCNkhWbUNTNjgwcnVLUkVVNmdkQlpoMFB2RHYrUmFDYURBPT0K",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.7.2/PrintSmile-Studio-0.7.2-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySTlZaUg3aDJaM29aWE5WbVpiaktlVVNaWlFRMU52d0dLNERxNDM2ZXJvbU9yVE9tVnJ2U0o0QUZzOGwzU3dOYTVqZS9XdzFXTnZ6Um5NR1lad3cxSUFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjM4NTM0CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC43LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4yCkNlc0ZhZjZvWUY4bzhUalkzM29vRUtXMFJFbG5UZ0ZUZW8rZ0hZZ1dBN0JBMzlleEdRaGlCNkhWbUNTNjgwcnVLUkVVNmdkQlpoMFB2RHYrUmFDYURBPT0K",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.7.2/PrintSmile-Studio-0.7.2-setup.exe"
+    }
+  }
+}
