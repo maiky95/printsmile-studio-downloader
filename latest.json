@@ -1,0 +1,15 @@
+{
+  "version": "0.11.0",
+  "notes": "Studio 0.11.0: seis puertas por tipo de trabajo; cada caso muestra sus pasos y un solo siguiente paso; pantallas con menos texto",
+  "pub_date": "2026-12-26T00:47:15.791Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySTZGRFYyZXpzMjdNRTJUN1JIc21IOXF1NEpUREpqK3NwY3lXTTMzejQxczJxcnRjaW9CdWV1aGc4Q2t3ZU5iNjRFTUlJYXRXTzM2Y2tTM1E4S09jUGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ2MDI5CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4xMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjAKZWswUXMzbUtUOWdIUzJJUWJUR20zbUtxTnpDLzZqckNxSUhiN1FEcFhyUGpQYXNzNzBMR1pTbk1pbHFhdUxSWEhRTXVFRDUzYXZ3V3Iwd212WGtLQXc9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.11.0/PrintSmile-Studio-0.11.0-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySTZGRFYyZXpzMjdNRTJUN1JIc21IOXF1NEpUREpqK3NwY3lXTTMzejQxczJxcnRjaW9CdWV1aGc4Q2t3ZU5iNjRFTUlJYXRXTzM2Y2tTM1E4S09jUGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ2MDI5CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4xMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjAKZWswUXMzbUtUOWdIUzJJUWJUR20zbUtxTnpDLzZqckNxSUhiN1FEcFhyUGpQYXNzNzBMR1pTbk1pbHFhdUxSWEhRTXVFRDUzYXZ3V3Iwd212WGtLQXc9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.11.0/PrintSmile-Studio-0.11.0-setup.exe"
+    }
+  }
+}
