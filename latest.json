@@ -1,0 +1,15 @@
+{
+  "version": "0.11.1",
+  "notes": "Studio 0.11.1: mucho menos texto en pantalla; Aplicaciones con tarjetas cortas, CBCT más simple y las explicaciones detrás de un botón «?»",
+  "pub_date": "2026-12-26T01:00:50.489Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySXppRUdqSHdlZXh4VGxzc3l3Q2hxWG5DeEgrdktkaFNBZS9EQU1PU0RmV1RqOG9weE5PMWg0bEt0cGxUZGpDUjhaUldSSnc5SHNTeThVNXM0K0c4TUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ2ODQ1CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4xMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjEKTFdFYXF1NWtqdDdoa2Q3WU1jb3RLL1FYSVdaZDJQZzE1NEE4bUpyWkxGbHVubVpOVytvZ0Q2ZFh5c0RLdmNSOWhtU1ZzWkJuTGRFKzJrVUtLOGpKQWc9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.11.1/PrintSmile-Studio-0.11.1-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySXppRUdqSHdlZXh4VGxzc3l3Q2hxWG5DeEgrdktkaFNBZS9EQU1PU0RmV1RqOG9weE5PMWg0bEt0cGxUZGpDUjhaUldSSnc5SHNTeThVNXM0K0c4TUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjQ2ODQ1CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4xMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjExLjEKTFdFYXF1NWtqdDdoa2Q3WU1jb3RLL1FYSVdaZDJQZzE1NEE4bUpyWkxGbHVubVpOVytvZ0Q2ZFh5c0RLdmNSOWhtU1ZzWkJuTGRFKzJrVUtLOGpKQWc9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.11.1/PrintSmile-Studio-0.11.1-setup.exe"
+    }
+  }
+}
