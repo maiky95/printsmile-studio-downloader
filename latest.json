@@ -1,0 +1,15 @@
+{
+  "version": "0.27.0",
+  "notes": "Studio 0.27.0: nivelar con NiTi en DentalBiomech Pro (forma ideal del arco, brackets donde están, ligaduras y arco base)",
+  "pub_date": "2027-01-02T19:38:10.958Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySTBIYWhuNXY4RitOZVptOTQrMFlMMGxhY3VtY09HaGt6WEhLZVVSVzE1ak1uY0ZnU2dSLzVEejRld2xUOEFDZ1krWWUzN2d1d1RnRlpwWGRiRm5MV1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE4Njg2CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4yNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI3LjAKODAyYTVJWmUzZDZKRHNRT1gwMWd1STBsOFFkY0lwVmc1dmtTS20rWlVQQ2hNbVZGdXR0dE82VUVhWUVBbTlUL0xaY3ZKcWI5cTBHaTRON2VMcVNuRFE9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.27.0/PrintSmile-Studio-0.27.0-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySTBIYWhuNXY4RitOZVptOTQrMFlMMGxhY3VtY09HaGt6WEhLZVVSVzE1ak1uY0ZnU2dSLzVEejRld2xUOEFDZ1krWWUzN2d1d1RnRlpwWGRiRm5MV1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTE4Njg2CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4yNy4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI3LjAKODAyYTVJWmUzZDZKRHNRT1gwMWd1STBsOFFkY0lwVmc1dmtTS20rWlVQQ2hNbVZGdXR0dE82VUVhWUVBbTlUL0xaY3ZKcWI5cTBHaTRON2VMcVNuRFE9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.27.0/PrintSmile-Studio-0.27.0-setup.exe"
+    }
+  }
+}
