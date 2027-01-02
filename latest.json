@@ -1,0 +1,15 @@
+{
+  "version": "0.24.0",
+  "notes": "Studio 0.24.0: en DentalBiomech Pro, diseñar la fuerza y buscar con qué conseguirla, o poner la mecánica y ver qué hace",
+  "pub_date": "2027-01-02T17:01:05.329Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySTBpQ0YrMUpXVzFDRG9uMnZta0tOd2ZhTFpHdWtGcHZSVjlkR2VnMmJwYUlOUGYrN1k3VTdtSkxBQmdnTjdONjlsWEZhTWJkZ3hKa3pCVFI0QVN6K3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5MjU4CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4yNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI0LjAKazRhT0trSnhLMGNZSGlpc09OMTRONHo3RHk5UEp3dTc5b1BSbU0wU3hpL2NwNHR2YzhSc2pRZFM3UnhCNkUyS1NtTy8vOWVZa29qaXZ2SW8rMUFJQVE9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.24.0/PrintSmile-Studio-0.24.0-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySTBpQ0YrMUpXVzFDRG9uMnZta0tOd2ZhTFpHdWtGcHZSVjlkR2VnMmJwYUlOUGYrN1k3VTdtSkxBQmdnTjdONjlsWEZhTWJkZ3hKa3pCVFI0QVN6K3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTA5MjU4CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4yNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI0LjAKazRhT0trSnhLMGNZSGlpc09OMTRONHo3RHk5UEp3dTc5b1BSbU0wU3hpL2NwNHR2YzhSc2pRZFM3UnhCNkUyS1NtTy8vOWVZa29qaXZ2SW8rMUFJQVE9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.24.0/PrintSmile-Studio-0.24.0-setup.exe"
+    }
+  }
+}
