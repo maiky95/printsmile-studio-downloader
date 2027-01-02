@@ -1,0 +1,15 @@
+{
+  "version": "0.26.0",
+  "notes": "Studio 0.26.0: ansas de cierre (T, vertical, hélice y L) en arco continuo o segmentos, extracciones y las seis geometrías con NiTi en DentalBiomech Pro",
+  "pub_date": "2027-01-02T18:06:04.569Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySXcyS1FaRjVRY3NDUzYvOGJhVU1oSjl0S280MlpqNjhNa0djRU1McUdkVGdJWEhKNjZPbWxRZjdZN1M2dmVIQi9FN2lTWjVEY2ZlNnF5eUszRlNQOEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTEzMTU5CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4yNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI2LjAKOU5kVDBGdTNleWJvUEIvbU96eloreHJGaitBMStubkEzL2x3VXJ6TVVsb3FaeHpKVmt0eE1iSVJOMGZpWS9pdzRsVVZIRzNmeW1Za1l6aktlZ28zQ3c9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.26.0/PrintSmile-Studio-0.26.0-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySXcyS1FaRjVRY3NDUzYvOGJhVU1oSjl0S280MlpqNjhNa0djRU1McUdkVGdJWEhKNjZPbWxRZjdZN1M2dmVIQi9FN2lTWjVEY2ZlNnF5eUszRlNQOEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTEzMTU5CWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4yNi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI2LjAKOU5kVDBGdTNleWJvUEIvbU96eloreHJGaitBMStubkEzL2x3VXJ6TVVsb3FaeHpKVmt0eE1iSVJOMGZpWS9pdzRsVVZIRzNmeW1Za1l6aktlZ28zQ3c9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.26.0/PrintSmile-Studio-0.26.0-setup.exe"
+    }
+  }
+}
