@@ -1,0 +1,15 @@
+{
+  "version": "0.25.0",
+  "notes": "Studio 0.25.0: Cefalometría (Steiner, Ricketts y McNamara comparados) y un solo cálculo de espacio para bandas",
+  "pub_date": "2027-01-02T17:30:06.794Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySXdST1BCb3FWODRlQU1TMDFlenQ4bkFKVlRkK0pKTjE0TmptSzlrNmZEaEhXa2p5U3g1RmNpeHcybXhueGFCZENaU0ZISUN5QlVpVU50ZmlRTDVhK2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTExMDAxCWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4yNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI1LjAKWVY2ek9NZjV6OUZkQWNUajRjd0RETW43V1o5MmpZdHJCcmp4bzhyaFZOSFVRbFY0eDczYXVHcXI1UDNEVG5OZnh3Y25NWHMrQmZDWkRRSnRXWFlxQ1E9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.25.0/PrintSmile-Studio-0.25.0-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbG5yMGs3WnUySXdST1BCb3FWODRlQU1TMDFlenQ4bkFKVlRkK0pKTjE0TmptSzlrNmZEaEhXa2p5U3g1RmNpeHcybXhueGFCZENaU0ZISUN5QlVpVU50ZmlRTDVhK2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4OTExMDAxCWZpbGU6UHJpbnRTbWlsZSBTdHVkaW9fMC4yNS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjI1LjAKWVY2ek9NZjV6OUZkQWNUajRjd0RETW43V1o5MmpZdHJCcmp4bzhyaFZOSFVRbFY0eDczYXVHcXI1UDNEVG5OZnh3Y25NWHMrQmZDWkRRSnRXWFlxQ1E9PQo=",
+      "url": "https://github.com/maiky95/printsmile-studio-downloader/releases/download/v0.25.0/PrintSmile-Studio-0.25.0-setup.exe"
+    }
+  }
+}
